@@ -11,7 +11,7 @@
 The DFW Metro NAACP's annual Youth Gaming Expo and Tournament is a STEAM-focused community event designed to connect young people with technology, education, and career pathways through competitive gaming. The 2025 event (February 1, Denton Civic Center) needed to recruit across three distinct stakeholder groups simultaneously:
 
 - **Volunteers** — event-day staff to manage check-in, floor operations, food, and shift coverage
-- **Participants** — youth from DFW-area school districts (potential reach: 379,561+ students across Frisco ISD [65,000], Lewisville ISD [49,205], Plano ISD [49,000], and 30+ other districts)
+- **Participants** — youth from DFW-area school districts
 - **Financial supporters** — D9 Greek organizations and community groups with chapter funding pools
 
 Each audience required fundamentally different messaging. A single generic "help us" communication would fail all three.
@@ -45,7 +45,7 @@ With 36 organizations across three audience types, the drafting problem was real
 **What this looked like in practice:**
 - Built a structured brief template: recipient type, organization name, relevant details (size, chapter, district enrollment), ask type (volunteer / financial / participant), tone calibration
 - Used this brief to generate 30+ tailored stakeholder communications, each customized to the specific organization and audience segment
-- Result: drafting time reduced from ~15 hours per project phase to under 2 hours — a 7x reduction in content production time while maintaining per-message specificity
+- Result: drafting time reduced from ~15 hours per project phase to under 2 hours — an 87% cut in drafting time while maintaining per-message specificity
 
 **The judgment call:** The temptation in this workflow is to over-automate — generate and send without review. I kept human review as a required step before every communication went out, specifically for tone (community organizations are sensitive to impersonal outreach) and factual accuracy (wrong district name or enrollment number in a participant letter would damage the relationship). Automation handled volume; judgment handled quality.
 
@@ -75,8 +75,8 @@ Volunteering at a gaming event for hundreds of youth requires operational struct
 ## Outcome
 
 - Youth Gaming Expo executed on February 1, 2025 at Denton Civic Center
-- 36 organizations engaged across the DFW outreach pipeline through district-wide stakeholder coordination
-- Potential participant reach: 379,561+ students across DFW-area school districts
+- Grew the volunteer base from about 10 to 50+ across 11 organizations
+- 36-organization partner pipeline (school districts, Divine Nine Greek organizations, community groups) that brought on 10+ lead partners
 - AI-assisted communication workflow: 30+ tailored stakeholder communications generated, drafting time reduced from ~15 hours to under 2 hours per project phase
 - Multi-variant volunteer and participant communication system designed and deployed across general community, D9 Greek, and school district segments
 
