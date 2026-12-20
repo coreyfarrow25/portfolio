@@ -4,7 +4,7 @@
 
 Three things before you scroll:
 
-→ **[DORA Metrics Dashboard](./dora-metrics-dashboard/)** — a working Python CLI that pulls all four DevOps performance metrics for any GitHub repo and classifies them against DORA's Elite/High/Medium/Low bands. The [README](./dora-metrics-dashboard/) documents proxy decisions the same way a PRD documents scope decisions.
+→ **[DORA Metrics Dashboard](./dora-metrics-dashboard/)** — a working Python CLI that pulls the 4 key DORA delivery metrics for any GitHub repo and classifies them against DORA's Elite/High/Medium/Low bands. The [README](./dora-metrics-dashboard/) documents proxy decisions the same way a PRD documents scope decisions.
 
 → **[GitHub Actions: Flaky Test Detection](./github-actions-case-study/)** — a full feature teardown + mini-PRD for a real gap in CI/CD tooling. RICE scoring, competitive benchmarks against BuildKite and CircleCI, and explicit tradeoff documentation.
 
@@ -38,7 +38,7 @@ These two case studies cover real internship work — verified deliverables, rea
 
 ### Tellegacy: Launching a Loneliness-Reduction Program at 25 Nursing Homes
 
-> **PM Internship** · Jan 2026–Present · Program launch, grant strategy, operational infrastructure
+> **PM Internship** · Jan 2026 – May 2026 · Program launch, grant strategy, operational infrastructure
 
 **Problem:** Tellegacy had a proven intergenerational program model — trained student "Legacy Builders" conducting 10 structured sessions with nursing home residents, culminating in a bound Legacy Book. Scaling it to 25 North Dakota facilities required a funded business case, a facility recruitment pipeline, and a program infrastructure facilities could sustain independently after funding ended. None of those existed.
 
@@ -50,7 +50,7 @@ These two case studies cover real internship work — verified deliverables, rea
 
 **Key decision:** Designed the program for train-the-trainer delivery from the start — so facilities could run Tellegacy after CMP funding ended at near-zero marginal cost (staff time + printing). The alternative, Tellegacy-staffed delivery at all 25 sites, would have collapsed when the grant period closed.
 
-**Outcome:** $187,500 grant application submitted. Program scoped for up to 200 residents served (3–8 per facility × 25 facilities). Grant inventory tracking 40+ opportunities with deadlines and fit scores. Standardized toolkit designed to reduce administrative lead time for future site launches by ~20%.
+**Outcome:** $187,500 grant application submitted. Program scoped for up to 200 residents served (3–8 per facility × 25 facilities). Grant inventory tracking 40+ opportunities with deadlines and fit scores. Project management toolkit designed to cut new-site launch prep by ~20%.
 
 📁 [`tellegacy-pm-internship/`](./tellegacy-pm-internship/)
 
@@ -64,10 +64,10 @@ These two case studies cover real internship work — verified deliverables, rea
 
 **What I owned:**
 - Designed a three-variant stakeholder communication system: standard volunteer recruitment, D9 Greek org version with financial contribution ask (recognizing chapter funding pools as an available resource a generic letter leaves untapped), and school district participant outreach with a STEAM education framing
-- Built a prompt-based AI workflow to generate 30+ tailored communications at scale: structured a brief template (recipient type, org name, relevant details, ask type) → used it to generate per-org messages → human review before send for tone and factual accuracy. Drafting time: 15 hours → under 2 hours per project phase
+- Built a prompt-based AI workflow to generate 30+ tailored communications at scale: structured a brief template (recipient type, org name, relevant details, ask type) → used it to generate per-org messages → human review before send for tone and factual accuracy. Drafting time: 15 hours → under 2 hours per project phase (87% less)
 - Contributed to event-day logistics design: proposed wristband system (vs. re-verification at re-entry) to eliminate check-in bottleneck, designed shift structure across venue areas, pushed for two short pre-event Zoom huddles over a long briefing document to reduce volunteer no-show friction
 
-**Outcome:** Gaming Expo executed February 1, 2025. 36 organizations engaged. Potential reach: 379,561+ students across Frisco ISD (65K), Lewisville ISD (49K), Plano ISD (49K), and 30+ other DFW-area school districts.
+**Outcome:** Gaming Expo executed February 1, 2025. Grew the volunteer base from about 10 to 50+ across 11 organizations. Built a 36-organization partner pipeline (school districts, Divine Nine Greek organizations, community groups) that brought on 10+ lead partners.
 
 📁 [`cbates-pm-internship/`](./cbates-pm-internship/)
 
@@ -81,7 +81,7 @@ These two case studies cover real internship work — verified deliverables, rea
 
 ### BeReal: Mood Prompt — Feature Prioritization Using RICE Framework
 
-> **Externship** · Full PM cycle: research → prioritization → PRD → user testing plan → stakeholder pitch
+> **Product Management Extern: BeReal (virtual externship program)** · January – July 2026 · Full PM cycle: research → prioritization → PRD → user testing plan → stakeholder pitch
 
 **Problem:** BeReal had strong engagement metrics — 40M MAUs, 25M DAUs, 62.5% DAU:MAU, 70% of users posting daily — but its posts generated one burst of social interaction and went quiet. You could see what someone was doing; you had no signal about how they felt. Compared to Snapchat's streaks and reaction systems, BeReal's social layer was thin. The question: could adding emotional context improve retention without breaking the "authentic, unfiltered" brand that drove 40% of users to post within the 2-minute window?
 
@@ -209,7 +209,7 @@ These two case studies cover real internship work — verified deliverables, rea
 
 > **Built project** · Functional CLI tool
 
-A Python CLI that pulls all four DORA metrics (Deployment Frequency, Lead Time for Changes, Change Failure Rate, MTTR) for any GitHub repo and renders them as a benchmarked, color-coded dashboard.
+A Python CLI that pulls the 4 key DORA delivery metrics (Deployment Frequency, Lead Time for Changes, Change Failure Rate, MTTR) for any GitHub repo and renders them as a benchmarked, color-coded dashboard.
 
 ```bash
 python main.py expressjs/express --days 90
@@ -245,21 +245,35 @@ ORDER BY SUM(l.principal) ASC;
 
 ---
 
+### Green Book — RAG Chatbot
+
+Green Book (Nov 2026): a RAG chatbot I built solo that answers first-gen youth's college, trades and financial-aid questions from 58 human-reviewed pages for the Charlottesville metro. Hybrid search (Voyage embeddings + full-text in Supabase pgvector); Claude answers only from retrieved passages, and a check step withholds any answer with an unverified citation or number. Code is private for now.
+
+---
+
+### Senior Golfer Pairing Plugin
+
+> **Course project** · Project & Product Management (COMM 3200), UVA McIntire · Team of 5 · Fall 2026
+
+- Interviewed 20 assisted-living residents in person (empathy map, 4 insights) and coded 69 peer comments into 10 themes
+- We pivoted from a standalone senior-golf app to a staff-facing tee-sheet plugin golfers never install
+- Wrote the PRD and architecture (12 requirements, 5 pilot metrics) and coded the clickable prototype in Claude Code
+
+---
+
 ## Technical Skills
 
 ---
 
 ### Consumer Sentiment Pipeline: Beats by Dre Competitive Positioning
 
-> **Externship** · Data analytics role — built the pipeline, synthesized findings into a positioning recommendation
+> **Data Analytics Extern: Beats by Dre (virtual externship program)** · Built the pipeline, synthesized findings into a positioning recommendation
 
-Analyzed 5,127 Amazon reviews across 5 headphone brands. Sound quality averaged 4.47★ for Beats Pill — essentially tied with JBL Charge 5 at 4.46★. But sentiment and word frequency analysis told a different story: Beats owned "bass" and "sound quality" in positive review language; JBL owned "battery" and "durability." The competitive risk wasn't a better-sounding speaker — it was JBL building a reliability positioning that targets a different buyer motivation entirely.
+Analyzed 5,127 Amazon reviews of 5 portable speakers. Sound quality averaged 4.47★ for Beats Pill — essentially tied with JBL Charge 5 at 4.46★. But sentiment and word frequency analysis told a different story: Beats owned "bass" and "sound quality" in positive review language; JBL owned "battery" and "durability." The competitive risk wasn't a better-sounding speaker — it was JBL building a reliability positioning that targets a different buyer motivation entirely.
 
 A separate survey (n=4,979) found that 53% of respondents were unlikely to purchase despite the strong satisfaction scores — a gap between product quality and purchase intent that the review analysis helped explain: Beats wins the listening experience but hasn't closed the "will it last?" objection that drives the final purchase decision.
 
 The skill that transfers to PM work: using data to reframe the question, not just answer it. Star ratings said "you're tied." Deeper analysis said "you're differentiated in ways you may not be deliberately building."
-
-*(5,127 Amazon reviews · r = +0.83 polarity-to-rating correlation · 30 charts)*
 
 📁 [`consumer-insights-nlp/`](./consumer-insights-nlp/)
 
