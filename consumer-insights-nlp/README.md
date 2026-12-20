@@ -5,7 +5,7 @@
 ![TextBlob](https://img.shields.io/badge/TextBlob-NLP-green)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-orange)
 
-> **Role context:** Data analytics externship — built and operated the analysis pipeline, synthesized findings into a competitive positioning recommendation.
+> **Data Analytics Extern: Beats by Dre (virtual externship program)** — built and operated the analysis pipeline, synthesized findings into a competitive positioning recommendation.
 
 ---
 
