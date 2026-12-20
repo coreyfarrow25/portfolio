@@ -81,4 +81,4 @@ The General Social Survey (GSS) analysis project applies course concepts to real
 
 ## 📬 Contact
 
-**Corey Farrow** · coreyfarrow25@gmail.com · [LinkedIn](https://linkedin.com/in/coreyfarrowjr)
+**Corey Farrow** · coreyfarrow25@gmail.com · [LinkedIn](https://www.linkedin.com/in/coreyfarrow/)
