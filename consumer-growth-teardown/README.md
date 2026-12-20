@@ -120,4 +120,4 @@ BeReal showed this at 40M users. The question is whether a platform at 2B users 
 
 **Data sources:** BeReal engagement benchmarks from BeReal By The Numbers (40M MAU, 25M DAU, 62.5% DAU:MAU, 70% daily post rate, 40% post within 2-min window). Instagram MAU and DAU:MAU estimates from public earnings reports and third-party industry analysis.
 
-**Contact:** coreyfarrow25@gmail.com · [LinkedIn](https://linkedin.com/in/coreyfarrowjr)
+**Contact:** coreyfarrow25@gmail.com · [LinkedIn](https://www.linkedin.com/in/coreyfarrow/)
