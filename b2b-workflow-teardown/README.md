@@ -109,4 +109,4 @@ That's a product positioning shift, not just a feature. And it's grounded in the
 
 ---
 
-**Contact:** coreyfarrow25@gmail.com · [LinkedIn](https://linkedin.com/in/coreyfarrowjr)
+**Contact:** coreyfarrow25@gmail.com · [LinkedIn](https://www.linkedin.com/in/coreyfarrow/)
