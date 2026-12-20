@@ -66,4 +66,4 @@ Personal reference covering: help functions, assignment and basics, vectors, dat
 
 ## 📬 Contact
 
-**Corey Farrow** · coreyfarrow25@gmail.com · [LinkedIn](https://linkedin.com/in/coreyfarrowjr)
+**Corey Farrow** · coreyfarrow25@gmail.com · [LinkedIn](https://www.linkedin.com/in/coreyfarrow/)
