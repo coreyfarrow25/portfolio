@@ -9,9 +9,9 @@
 
 ## Problem
 
-Engineering and DevOps teams use the four DORA metrics — Deployment Frequency, Lead Time for Changes, Change Failure Rate, and MTTR — to benchmark delivery performance. The [2023 State of DevOps Report](https://dora.dev/) found that elite-performing teams deploy 182× more frequently and recover from failures 2,604× faster than low performers. But most teams don't have visibility into where they sit — the metrics live across GitHub, Jira, PagerDuty, and incident logs, with no single view.
+Engineering and DevOps teams use the 4 key DORA delivery metrics — Deployment Frequency, Lead Time for Changes, Change Failure Rate, and MTTR — to benchmark delivery performance. The [2023 State of DevOps Report](https://dora.dev/) found that elite-performing teams deploy 182× more frequently and recover from failures 2,604× faster than low performers. But most teams don't have visibility into where they sit — the metrics live across GitHub, Jira, PagerDuty, and incident logs, with no single view.
 
-This tool pulls the four DORA metrics for any GitHub repo using the public GitHub API and renders them as a benchmarked dashboard, colored by DORA performance band.
+This tool pulls the 4 key DORA delivery metrics for any GitHub repo using the public GitHub API and renders them as a benchmarked dashboard, colored by DORA performance band.
 
 ---
 
