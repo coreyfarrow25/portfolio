@@ -1,6 +1,6 @@
 # Tellegacy: Launching a Loneliness-Reduction Program at 25 Nursing Homes
 
-> **PM Internship** · Jan 2026–Present · Program launch, grant strategy, operational infrastructure
+> **PM Internship** · Jan 2026 – May 2026 · Program launch, grant strategy, operational infrastructure
 >
 > *Note: This case study covers program management work, not software product management. The PM-transferable skills — business case writing, stakeholder research, system design, launch planning — are the point.*
 
@@ -73,7 +73,8 @@ I built the outreach contact database: researching the North Dakota Hospital Ass
 ## Outcome
 
 - $187,500 CMP grant application drafted and submitted for review by ND HHS
-- Grant intelligence database: 40+ programs tracked with deadline status, fit scoring, and strategy notes — designed to reduce administrative lead time for future grant applications by ~20% through standardized workflows
+- Grant intelligence database: 40+ programs tracked with deadline status, fit scoring, and strategy notes
+- Project management toolkit designed to cut new-site launch prep by ~20%
 - Stakeholder contact database: 15+ ND healthcare associations and GWEP program contacts researched and documented for facility recruitment outreach
 - Sustainability infrastructure: train-the-trainer model documented and included in grant appendix; program designed for near-zero cost continuation after CMP funding period
 
