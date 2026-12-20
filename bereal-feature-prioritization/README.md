@@ -1,9 +1,11 @@
 # BeReal Feature Prioritization: RICE Framework Case Study
 
+> **Product Management Extern: BeReal (virtual externship program)** · January – July 2026
+
 ![Framework](https://img.shields.io/badge/Framework-RICE%20Scoring-6366f1)
 ![Deliverable](https://img.shields.io/badge/Deliverable-PRD%20%2B%20Pitch-f59e0b)
 ![Method](https://img.shields.io/badge/Method-User%20Research-10b981)
-![Output](https://img.shields.io/badge/Output-Shipped%20Feature%20Spec-blue)
+![Output](https://img.shields.io/badge/Output-Feature%20Spec-blue)
 
 ---
 
